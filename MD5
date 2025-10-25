@@ -1,0 +1,16 @@
+713204ea2c9b581fa633a5005e8ff392 *DESCRIPTION
+2efa2d47d81f15947ef55e51f2107a2e *LICENSE
+1fa9e8b5425588bf1c5c9e629c14d2a4 *NAMESPACE
+06daabdd0f2a9919dc8e328b7280e033 *NEWS.md
+2a89b26dc2d2aca0a65e8fd9c21bb0b5 *R/convert_to_snirh.R
+09f876f41ae940f3c19c69930bc6fd71 *R/get_stations.R
+3f4efd5df26fb46a169ecec53fa66595 *R/parameters.R
+03952b242444e99f6e52c982ecf88ad1 *R/zzz.R
+007055343e2861848356a753ec98e89b *README.md
+92c1d9e76a4d60ddf179145fb14aeae3 *data/parameters.rda
+e2217f8f6363a78022058d919a4d55a4 *man/check_station_status.Rd
+e5c0fbc30c16ceb2d791b9c7afc73407 *man/convert_to_snirh.Rd
+7c70ff9207288ffd69d7f549df5806de *man/figures/logo.png
+7c2bb37715b7c9aad9c54f5149344ca1 *man/get_snirh_stations.Rd
+0496bc78a803e2dbc1b185a73aa5b285 *man/list_snirh_parameters.Rd
+6eabbf0f40a57d43e90fb5c6b9afca4d *man/parameters.Rd
